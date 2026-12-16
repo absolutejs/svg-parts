@@ -1,0 +1,23 @@
+{
+	"contract": 2,
+	"identity": {
+		"name": "@absolutejs/svg-parts",
+		"category": "graphics",
+		"tagline": "Identify and recolor named parts of an SVG",
+		"description": "Read an SVG as named, recolourable parts — a part is a set of shapes, not a hex value.",
+		"docsUrl": "https://github.com/absolutejs/svg-parts"
+	},
+	"discovery": {
+		"intents": ["identify and recolor named parts of an SVG"],
+		"keywords": ["graphics", "svg", "parts"]
+	},
+	"integration": {
+		"mode": "code-first",
+		"description": "Import @absolutejs/svg-parts in application code. Additional entry points include ./react."
+	},
+	"settings": {
+		"type": "object",
+		"properties": {}
+	},
+	"wiring": []
+}
